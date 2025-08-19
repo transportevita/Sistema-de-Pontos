@@ -1,0 +1,7 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#e9ecef"/>
+  <circle cx="100" cy="80" r="30" fill="#6c757d"/>
+  <path d="M60 140 Q60 120 80 120 L120 120 Q140 120 140 140 L140 180 L60 180 Z" fill="#6c757d"/>
+  <text x="100" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6c757d">Foto</text>
+</svg>
+
